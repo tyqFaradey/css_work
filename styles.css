@@ -1,0 +1,168 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: sans-serif;
+  background-color: white;
+}
+
+.navigation {
+  background-color: #c1c1c1;
+
+  padding: 1rem 5rem;
+  gap: 1rem;
+  display: flex;
+}
+
+.header {
+  padding: 1rem 5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.company_name {
+  display: flex;
+  flex-direction: column;
+  align-items: left;
+}
+
+.company_info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.button {
+    padding: 10px 24px;
+
+    border-radius: 50px;
+
+    cursor: pointer;
+}
+
+.order_call {
+  background-color: transparent;
+  color: orange;
+  border: 2px solid orange;
+}
+
+.send_request {
+  background-color: orange;
+  color: white;
+  border: 2px solid orange;
+  align-self: center;
+}
+
+
+.image_container {
+  position: relative;
+  display: inline-block;
+  padding: 0 5rem;
+
+  width: 100%;
+}
+
+.image_container img {
+  display: block;
+  height: auto;
+  max-width: 100%;
+}
+
+.overlay_text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  gap: 20px;
+
+  width: 30%;
+
+  color: white;
+}
+
+
+.descs {
+  width: 100%;
+
+  padding: 2rem 5rem;
+
+  display: flex;
+  justify-content: space-between;
+  color: white;
+
+  background-color: lightgreen;
+}
+
+.desc_item {
+  font-size: 20px;
+  max-width: 30%;
+  display: flex;
+  gap: 10px;
+}
+
+.desc_text {
+  width: 100%;
+  align-items: center;
+  white-space: wrap;
+}
+
+.services {
+
+  padding: 2rem 5rem;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  background-color: darkgrey;
+
+
+  width: 100%;
+}
+
+
+.service_item {
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+}
+
+.img {
+  position: relative;
+  display: inline-block;
+  padding: 0 5rem;
+  border-radius: 20px;
+  width: 100%;
+}
+
+.img img {
+  display: block;
+  height: auto;
+  max-width: 100%;
+
+  border-radius: 20px;
+}
+
+
+
+.service_overview {
+  width:  60%;
+  margin-top: -30px;
+  background-color: white;
+  position: relative;
+  z-index: 1;
+}
